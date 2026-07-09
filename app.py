@@ -189,7 +189,7 @@ if page == "🏠 Sales Overview":
             sales_df
             .groupby("Order Date")["Sales"]
             .sum()
-            .resample("M")
+            .resample("ME")
             .sum()
         )
 
